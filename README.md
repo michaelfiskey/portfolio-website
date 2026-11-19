@@ -14,5 +14,5 @@ I disagree that artificially generated code should be considered the default...a
 As AI use started to be encouraged more and more, I felt myself excessively relying on it to code. Not only was my ability
 to code by hand starting to atrophy, but it started obstructing my ability to grow as a developer, since anything I didn't
 understand I could easily hand off to an LLM to complete for me.
-Until a concept I have learned has become muscle memory, I avoid resorting to artificial implementation.
+Until a concept I have learned has become muscle memory, I now avoid resorting to artificial implementation.
 That applies to anything you'll find in my portfolio (unless otherwise specified).
