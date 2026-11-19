@@ -5,122 +5,134 @@
         <meta name="description" content="My portfolio that showcases the technical skills I gained over the years.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta charset="UTF-8">
+        <link rel="stylesheet" href="styles.css">
     </head>
     <body>
-        <header>
-            <nav class="navbar">
+        <nav id="navbar">
+            <a href="#" id="logo">MF</a> 
+            <div id="navbar-link-container">
                 <a href="#experience">Experience</a>
                 <a href="#education">Education</a>
                 <a href="#projects">Projects</a>
                 <a href="#contact">Contact</a>
-            </nav>
-            <section id="hero">
-                <h1>Michael Fiskey</h1>
-                <h3>Backend Software Engineer</h2>
-                <p>Put hero section here...</p>
-            </section>
-            <section id="experience">
-                <h2>Experience</h2>
-                <div id="wave-reaction" classname="info-card">
-                    <h4>Wave Reaction</h4>
-                    <div>
-                        <div classname="card-title">
-                            <h5>Software Engineer Intern</h5>
-                            <p>June 2026 - Present</p>
-                        </div>
-                        <ul>
-                            <li>
-                                Created a RAG-based AI help assistant in .NET/C# using AWS Bedrock, 
-                                Titan embeddings, and OpenSearch k-NN search to answer user questions 
-                                from help documentation across 30 product modules.
-                            </li>
-                            <li>
-                                Implemented tenant-aware retrieval using metadata filters on OpenSearch 
-                                k-NN queries, scoping results to each customer's licensed modules.
-                            </li>
-                            <li>
-                                Built a hash-based sync pipeline from SQL Server to OpenSearch 
-                                that incrementally adds, updates, and removes chunks, eliminating manual reindexing.
-                            </li>
-                            <li>
-                                Developed CLI application for remote BLE gateway communication over MQTT and AWS IoT.
-                            </li>
-                        </ul>
+            </div>
+        </nav>
+        <section id="hero">
+            <div id="intro">
+                <h1>MICHAEL FISKEY</h1>
+                <h3 style="margin-bottom: 0.7em">BACKEND SOFTWARE ENGINEER</h2>
+                <p>
+                    Sed voluptatem nostrum quia quis at. 
+                    Sit expedita at occaecati enim praesentium exercitationem perferendis. 
+                    Recusandae blanditiis omnis et. Inventore ut molestias omnis et maiores enim.
+                    Ex et dolore iste delectus non qui. Et explicabo ex iste doloribus reiciendis in dolore praesentium. 
+                    Ut libero ut minima. Suscipit ullam quisquam impedit.
+                </p>
+            </div>
+            <div id="about">
+                <img id="me-image" src="me.jpg" alt="photo of me"">
+            </div>
+        </section>
+        <section id="experience">
+            <h2>Experience</h2>
+            <div id="wave-reaction" className="info-card">
+                <h4>Wave Reaction</h4>
+                <div>
+                    <div className="card-title">
+                        <h5>Software Engineer Intern</h5>
+                        <p>June 2026 - Present</p>
                     </div>
-                    <div>
-                        <div classname="card-title">
-                            <h5>Quality Assurance Engineer Intern</h5>
-                            <p>January 2026 - May 2026</p>
-                        </div>
-                        <ul>
-                            <li>
-                                Tested 20+ new features across tech stack: React/React Native, .NET Core/.NET Framework, SQL Server, and AWS.
-                            </li>
-                            <li>
-                                Designed and executed test cases for new features, performing functional, integration, and regression testing.
-                            </li>
-                            <li>
-                                Identified, documented, and tracked 50+ bugs through resolution in Azure Boards.
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-                <div id="sandl-companies" classname="info-card">
-                    <div classname="card-title">
-                        <h4>S&L Companies</h4>
-                        <p>January 2025 - December 2025</p>
-                    </div>
-                    <h5>Analytics Engineer</h5>
                     <ul>
                         <li>
-                            Built a geospatial data optimization pipeline that spatially joined visitor telemetry data with GIS carrier route boundaries, 
-                            eliminating low-yield distributions across 5 states to cut annual print spend by $400,000 for 115+ Culver's locations.
+                            Created a RAG-based AI help assistant in .NET/C# using AWS Bedrock, 
+                            Titan embeddings, and OpenSearch k-NN search to answer user questions 
+                            from help documentation across <b>30</b> product modules.
                         </li>
                         <li>
-                            Engineered an automated pipeline that processes 5,000+ weekly customer reviews, matches employee names mentioned in positive 
-                            reviews against a 7,000-person employee database, and awards points that power a Culver's franchise employee rewards program.
-
+                            Implemented tenant-aware retrieval using metadata filters on OpenSearch 
+                            k-NN queries, scoping results to each customer's licensed modules.
                         </li>
                         <li>
-                            Automated 10+ reporting workflows for operations, marketing, and accounting teams, 
-                            eliminating ~600 hours a year of repetitive data compilation.
+                            Built a hash-based sync pipeline from SQL Server to OpenSearch 
+                            that incrementally adds, updates, and removes chunks, eliminating manual reindexing.
+                        </li>
+                        <li>
+                            Developed CLI application for remote BLE gateway communication over MQTT and AWS IoT.
                         </li>
                     </ul>
                 </div>
-            </section>
-            <section id="education">
-                <h2>Education</h2>
-                <div id="uw-milwaukee" classname="card-title">
-                    <div>
-                        <h4>University of Wisconsin-Milwaukee</h4>
-                        <h5>M.S. Computer Science (AI/ML Emphasis)</h5>
+                <div>
+                    <div className="card-title">
+                        <h5>Quality Assurance Engineer Intern</h5>
+                        <p>January 2026 - May 2026</p>
                     </div>
-                    <p>Expected May 2027</p>
+                    <ul>
+                        <li>
+                            Tested <b>20</b> new features across tech stack: React/React Native, .NET Core/.NET Framework, SQL Server, and AWS.
+                        </li>
+                        <li>
+                            Designed and executed test cases for new features, performing functional, integration, and regression testing.
+                        </li>
+                        <li>
+                            Identified, documented, and tracked <b>50</b> bugs through resolution in Azure Boards.
+                        </li>
+                    </ul>
                 </div>
-                <div id="uw-madison" classname="card-title">
-                    <div>
-                        <h4>University of Wisconsin-Madison</h4>
-                        <h5>B.A. Computer Science</h5>
-                    </div>
-                    <p>May 2024</p>
+            </div>
+            <div id="sandl-companies" className="info-card">
+                <div className="card-title">
+                    <h4>S&L Companies</h4>
+                    <p>January 2025 - December 2025</p>
                 </div>
-            </section>
-            <section id="projects">
-                <h2>Projects</h2>
-            </section>
-            <section id="technical-skills">
-                <h2>Technical Skills</h2>
+                <h5>Analytics Engineer</h5>
                 <ul>
-                    <li><b>Languages:</b> C#, Java, Python, JavaScript, TypeScript, SQL</li>
-                    <li><b>Frameworks & Libraries:</b> .NET, React, Node.js</li>
-                    <li><b>Testing Libraries: </b>xUnit, JUnit</li>
-                    <li><b>Services: </b> AWS (Bedrock, OpenSearch, IoT), Azure, Docker, Git</li>
-                </ul>
-            </section>
-            <section id="contact">
-                <h2>Contact</h2>
-            </section>
-        </header>
+                    <li>
+                        Built a geospatial data optimization pipeline that spatially joined visitor telemetry data with GIS carrier route boundaries, 
+                        eliminating low-yield distributions across <b>5</b>> states to cut annual print spend by <b>$400,000</b> for <b>115</b> Culver's locations.
+                    </li>
+                    <li>
+                        Engineered an automated pipeline that processes <b>5000</b> weekly customer reviews, matches employee names mentioned in positive 
+                        reviews against a <b>7000</b>-person employee database, and awards points that power a Culver's franchise employee rewards program.
 
+                    </li>
+                    <li>
+                        Automated <b>10</b> reporting workflows for operations, marketing, and accounting teams, 
+                        eliminating <b>~600</b> hours a year of repetitive data compilation.
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section id="education">
+            <h2>Education</h2>
+            <div id="uw-milwaukee" className="card-title">
+                <div>
+                    <h4>University of Wisconsin-Milwaukee</h4>
+                    <h5>M.S. Computer Science (AI/ML Emphasis)</h5>
+                </div>
+                <p>Expected May 2027</p>
+            </div>
+            <div id="uw-madison" className="card-title">
+                <div>
+                    <h4>University of Wisconsin-Madison</h4>
+                    <h5>B.A. Computer Science</h5>
+                </div>
+                <p>May 2024</p>
+            </div>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+        </section>
+        <section id="technical-skills">
+            <h2>Technical Skills</h2>
+            <ul>
+                <li><b>Languages:</b> C#, Java, Python, JavaScript, TypeScript, SQL</li>
+                <li><b>Frameworks & Libraries:</b> .NET, React, Node.js</li>
+                <li><b>Testing Libraries: </b>xUnit, JUnit</li>
+                <li><b>Services: </b> AWS (Bedrock, OpenSearch, IoT), Azure, Docker, Git</li>
+            </ul>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+        </section>
     </body>
 </html>
