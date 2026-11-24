@@ -6,6 +6,15 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta charset="UTF-8">
         <link rel="stylesheet" href="styles.css">
+        <script>
+            function scrollUp() {
+                window.scrollBy(0, window.innerHeight * -0.50);
+            }
+
+            function scrollDown() {
+                window.scrollBy(0, window.innerHeight * 0.50);
+            }
+        </script>
     </head>
     <body>
         <header>
@@ -14,7 +23,6 @@
                 <div id="navbar-link-container">
                     <a href="#resume">Resume</a>
                     <a href="#projects">Projects</a>
-                    <a href="#contact">Contact</a>
                 </div>
             </nav>
             <section id="hero">
@@ -168,9 +176,12 @@
                 <h2>Projects</h2>
                 <div class="line"></div>
             </section>
+            <div id="nav-button-container">
+                <button class="nav-button" id="up" onClick="scrollUp()">∧</button>
+                <button class="nav-button" id="down" onClick="scrollDown()">∨</button>
+            </div>
         </main>
-        <footer>
-                
+        <footer>      
         </footer>
     </body>
 </html>
