@@ -8,131 +8,169 @@
         <link rel="stylesheet" href="styles.css">
     </head>
     <body>
-        <nav id="navbar">
-            <a href="#" id="logo">MF</a> 
-            <div id="navbar-link-container">
-                <a href="#experience">Experience</a>
-                <a href="#education">Education</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </nav>
-        <section id="hero">
-            <div id="intro">
-                <h1>MICHAEL FISKEY</h1>
-                <h3 style="margin-bottom: 0.7em">BACKEND SOFTWARE ENGINEER</h2>
-                <p>
-                    Sed voluptatem nostrum quia quis at. 
-                    Sit expedita at occaecati enim praesentium exercitationem perferendis. 
-                    Recusandae blanditiis omnis et. Inventore ut molestias omnis et maiores enim.
-                    Ex et dolore iste delectus non qui. Et explicabo ex iste doloribus reiciendis in dolore praesentium. 
-                    Ut libero ut minima. Suscipit ullam quisquam impedit.
-                </p>
-            </div>
-            <div id="about">
+        <header>
+            <nav id="navbar">
+                <a href="#" id="logo">MF</a> 
+                <div id="navbar-link-container">
+                    <a href="#resume">Resume</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </nav>
+            <section id="hero">
+                <div id="intro">
+                    <h1>Michael Fiskey</h1>
+                    <h3 style="margin-bottom: 0.7em">Software Engineer</h2>
+                    <p>
+                        Sed voluptatem nostrum quia quis at. 
+                        Sit expedita at occaecati enim praesentium exercitationem perferendis. 
+                        Recusandae blanditiis omnis et. Inventore ut molestias omnis et maiores enim.
+                        Ex et dolore iste delectus non qui. Et explicabo ex iste doloribus reiciendis in dolore praesentium. 
+                        Ut libero ut minima. Suscipit ullam quisquam impedit.
+                    </p>
+                    <div id="socials-container">
+                        <a href="https://github.com/michaelfiskey" target="_blank">
+                            <svg class="socials-icon" xmlns="http://www.w3.org/2000/svg" class="icon" style="width: calc(1.5em + 0.5vw);height: (1.5em + 0.5vw);overflow: hidden;" version="1.1" viewBox="0 0 1024 1024">
+                                <path 
+                                    d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 
+                                    703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 
+                                    4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 
+                                    48.9 132.3 0 102.2-59 188.1-200 212.9a127.5 127.5 0 0 1 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"
+                                />
+                            </svg>
+                        </a>
+                        <a href="mailto:fiskey.michael@gmail.com">
+                            <svg class="socials-icon width="calc(1.8em + 0.5vw)" height="calc(1.8em + 0.5vw)" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M3.75 5.25L3 6V18L3.75 18.75H20.25L21 18V6L20.25 5.25H3.75ZM4.5 7.6955V17.25H19.5V7.69525L11.9999 14.5136L4.5 7.6955ZM18.3099 6.75H5.68986L11.9999 12.4864L18.3099 6.75Z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
                 <img id="me-image" src="me.jpg" alt="photo of me"">
-            </div>
-        </section>
-        <section id="experience">
-            <h2>Experience</h2>
-            <div id="wave-reaction" className="info-card">
-                <h4>Wave Reaction</h4>
-                <div>
-                    <div className="card-title">
-                        <h5>Software Engineer Intern</h5>
-                        <p>June 2026 - Present</p>
+            </section>
+        </header>
+        <main>
+            <article id="resume">
+                <section>
+                    <h2>Education</h2>
+                    <div class="line"></div>
+                    <div id="uw-milwaukee" class="card-title">
+                        <div>
+                            <h4>University of Wisconsin-Milwaukee</h4>
+                            <h5 style="margin-bottom:5%">M.S. Computer Science (AI/ML Emphasis), 4.0 GPA</h5>
+                        </div>
+                        <h4>Expected May 2027</h4>
                     </div>
-                    <ul>
-                        <li>
-                            Created a RAG-based AI help assistant in .NET/C# using AWS Bedrock, 
-                            Titan embeddings, and OpenSearch k-NN search to answer user questions 
-                            from help documentation across <b>30</b> product modules.
-                        </li>
-                        <li>
-                            Implemented tenant-aware retrieval using metadata filters on OpenSearch 
-                            k-NN queries, scoping results to each customer's licensed modules.
-                        </li>
-                        <li>
-                            Built a hash-based sync pipeline from SQL Server to OpenSearch 
-                            that incrementally adds, updates, and removes chunks, eliminating manual reindexing.
-                        </li>
-                        <li>
-                            Developed CLI application for remote BLE gateway communication over MQTT and AWS IoT.
-                        </li>
-                    </ul>
-                </div>
-                <div>
-                    <div className="card-title">
-                        <h5>Quality Assurance Engineer Intern</h5>
-                        <p>January 2026 - May 2026</p>
+                    <div id="uw-madison" class="card-title">
+                        <div>
+                            <h4>University of Wisconsin-Madison</h4>
+                            <h5>B.A. Computer Science</h5>
+                        </div>
+                        <h4>May 2024</h4>
                     </div>
-                    <ul>
-                        <li>
-                            Tested <b>20</b> new features across tech stack: React/React Native, .NET Core/.NET Framework, SQL Server, and AWS.
-                        </li>
-                        <li>
-                            Designed and executed test cases for new features, performing functional, integration, and regression testing.
-                        </li>
-                        <li>
-                            Identified, documented, and tracked <b>50</b> bugs through resolution in Azure Boards.
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div id="sandl-companies" className="info-card">
-                <div className="card-title">
-                    <h4>S&L Companies</h4>
-                    <p>January 2025 - December 2025</p>
-                </div>
-                <h5>Analytics Engineer</h5>
-                <ul>
-                    <li>
-                        Built a geospatial data optimization pipeline that spatially joined visitor telemetry data with GIS carrier route boundaries, 
-                        eliminating low-yield distributions across <b>5</b>> states to cut annual print spend by <b>$400,000</b> for <b>115</b> Culver's locations.
-                    </li>
-                    <li>
-                        Engineered an automated pipeline that processes <b>5000</b> weekly customer reviews, matches employee names mentioned in positive 
-                        reviews against a <b>7000</b>-person employee database, and awards points that power a Culver's franchise employee rewards program.
+                </section>
+                <section id="experience" style="margin-top: 4em">
+                    <h2>Experience</h2>
+                    <div class="line"></div>
+                    <div id="wave-reaction" class="info-card">
+                        <div class="card-title">
+                            <h4>Software Engineer Intern | Wave Reaction, Remote</h4>
+                            <h4>June 2026 - Present</h4>
+                        </div>
+                        <h5>Reusable Container Management, B2B</h5>
+                        <ul>
+                            <li>
+                                Shortened time-to-answer by <b>~3 minutes</b> per search for <b>10K</b> 
+                                enterprise users by architecting a tenant-aware RAG help assistant 
+                                (.NET/C#, AWS Bedrock, Titan, OpenSearch k-NN) with an automated 
+                                SQL Server to OpenSearch hash sync pipeline.
+                            </li>
+                            <li>
+                                Cut remote BLE gateway troubleshooting time by <b>~50%</b> by programming 
+                                an internal CLI tool that communicates with devices over MQTT and AWS IoT.
+                            </li>
+                        </ul>
+                    </div>
+                    <div id="sandl-companies" class="info-card">
+                        <div class="card-title">
+                            <h4>Analytics Engineer | S&L Companies, Portage, WI</h4>
+                            <h4>January 2025 - December 2025</h4>
+                        </div>
+                        <h5>Culver's Franchise</h5>
+                        <ul>
+                            <li>
+                                Reduced print spend by <b>$400K</b> per year across <b>115 locations</b> in <b>5 states</b> 
+                                by engineering a geospatial pipeline that joined visitor telemetry with USPS carrier route boundaries, 
+                                identifying and eliminating low-yield mailer routes (Python GeoPandas).
+                            </li>
+                            <li>
+                                Eliminated <b>50 hours/week</b> of manual review for <b>100 restaurant owners</b> 
+                                by automating a fuzzy matching data pipeline to map employee names in <b>5K</b> 
+                                weekly reviews to a <b>7K-person</b> database for an employee rewards program (Python).
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+                <section>
+                    <h2>Projects</h2>
+                    <div class="line"></div>
+                    <div id="local-lift" class="info-card">
+                        <h4>Local Lift</h4>
+                        <ul>
+                            <li>
+                                Generated <b>$10K</b> in revenue and reached <b>100+</b> franchise owners by designing an internal market-research platform
+                                that automatically aggregates and analyzes U.S. Census, Google Maps, and Placer.ai data for Culver's franchisees
+                                (React, Express.js).
+                            </li>
+                        </ul>
+                        <h4>Digit Classifier</h4>
+                        <ul>
+                            <li>
+                                Achieved <b>95%</b> accuracy on the MNIST dataset by constructing a deep neural network from scratch (No ML
+                                Libraries) in Python, including manual backpropagation, leaky ReLU, softmax, and cross-entropy loss
+                                functions.
+                            </li>
+                        </ul>
 
-                    </li>
-                    <li>
-                        Automated <b>10</b> reporting workflows for operations, marketing, and accounting teams, 
-                        eliminating <b>~600</b> hours a year of repetitive data compilation.
-                    </li>
-                </ul>
-            </div>
-        </section>
-        <section id="education">
-            <h2>Education</h2>
-            <div id="uw-milwaukee" className="card-title">
-                <div>
-                    <h4>University of Wisconsin-Milwaukee</h4>
-                    <h5>M.S. Computer Science (AI/ML Emphasis)</h5>
-                </div>
-                <p>Expected May 2027</p>
-            </div>
-            <div id="uw-madison" className="card-title">
-                <div>
-                    <h4>University of Wisconsin-Madison</h4>
-                    <h5>B.A. Computer Science</h5>
-                </div>
-                <p>May 2024</p>
-            </div>
-        </section>
-        <section id="projects">
-            <h2>Projects</h2>
-        </section>
-        <section id="technical-skills">
-            <h2>Technical Skills</h2>
-            <ul>
-                <li><b>Languages:</b> C#, Java, Python, JavaScript, TypeScript, SQL</li>
-                <li><b>Frameworks & Libraries:</b> .NET, React, Node.js</li>
-                <li><b>Testing Libraries: </b>xUnit, JUnit</li>
-                <li><b>Services: </b> AWS (Bedrock, OpenSearch, IoT), Azure, Docker, Git</li>
-            </ul>
-        </section>
-        <section id="contact">
-            <h2>Contact</h2>
-        </section>
+                    </div>
+                </section>
+                <section id="technical-skills" style="margin-bottom: 4em">
+                    <h2>Technical Skills</h2>
+                    <div class="line"></div>
+                    <ul>
+                        <li><b>Languages:</b> C#, Java, Python, JavaScript, TypeScript, SQL</li>
+                        <li><b>Frameworks & Libraries:</b> .NET, React, Node.js</li>
+                        <li><b>Testing Libraries: </b>xUnit, JUnit</li>
+                        <li><b>Services: </b> AWS (Bedrock, OpenSearch, IoT), Azure, Docker, Git</li>
+                    </ul>
+                </section>
+                <section id="leadership-and-involvement">
+                    <h2>Leadership & Involvement</h2>
+                    <div class="line"></div>
+                    <div class="card-title">
+                        <h4>Vice President & Social Media | Fundamentally Sound, Madsion, WI</h4>
+                        <h4>September 2022 - May 2024</h4>
+                    </div>
+                    <h5>A Cappella Student Organization</h5>
+                    <ul>
+                        <li>
+                            Grew TikTok to <b>615K</b> followers, Instagram to <b>30K</b>, generated <b>300M+</b> views, and secured partnerships with
+                            brands including <b>Genshin Impact</b> and <b>Men's Wearhouse</b>.
+                        </li>
+                        <li>
+                            Led a <b>2-week</b> winter tour reaching <b>12 schools</b> across <b>3 states</b> by coordinating travel, scheduling, budgeting,
+                            and venue logistics for <b>16 performers</b>.
+                        </li>
+                    </ul>
+                </section>
+            </article>
+            <section id="projects">
+                <h2>Projects</h2>
+                <div class="line"></div>
+            </section>
+        </main>
+        <footer>
+                
+        </footer>
     </body>
 </html>

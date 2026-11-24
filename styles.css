@@ -1,5 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
+:root {
+    --primary-bg-color: rgb(251, 234, 221);
+    --secondary-bg-color: rgb(64, 41, 28);
+    --tertiary-bg-color: rgb(252, 243, 237);
+    
+    --primary-txt-color: var(--secondary-bg-color);
+    --secondary-txt-color: var(--secondary-bg-color);
+    --tertiary-txt-color: var(--primary-bg-color);
+
+    --box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4);
+}
+
 *, *::before, *::after {
     margin: 0;
     padding: 0;
@@ -9,21 +21,24 @@
 html {
     box-sizing: border-box;
     scroll-behavior: smooth;
-    scroll-padding-top: 10vh;
+    scroll-padding-top: 12vh;
     
     font-family: "Poppins", sans-serif;
     font-style: normal;
     font-weight: 300;
-
 }
 
 body {
-    margin-left: 5%;
-    margin-right: 5%;
+    margin: 0;
     display: flex;
     flex-direction: column;
-    background-color: rgb(249, 255, 236);
-    color: rgb(61, 43, 33);
+    background-color: var(--primary-bg-color);
+    color: var(--primary-txt-color);
+}
+
+main {
+    margin-left: 6%;
+    margin-right: 6%;
 }
 
 b {
@@ -32,6 +47,22 @@ b {
 
 h1, h2, h3, h4, h5, h6 {
     font-weight: 400;
+    line-height: 1em;
+}
+
+h1, h2, h3, h4 {
+    text-transform: uppercase;
+}
+
+ul, ol {
+    margin-top: 0.5em;
+    margin-bottom: 1em;
+    margin-left: 2em;
+    line-height: 1em;
+}
+
+li {
+    margin-bottom: 0.7em;
 }
 
 h1 {
@@ -40,20 +71,78 @@ h1 {
     font-style: normal;
     line-height: 1em;
 
-    color: rgb(49, 58, 22);
+    color: var(--secondary-txt-color);
+}
+
+h2 {
+    font-weight:600;
 }
 
 h3 {
-    font-size: 1.5vw;
+    font-size: 1.8vw;
     font-family: "Poppins", sans-serif;
     font-weight: 200;
-    font-style: normal;
     line-height: 1em;
     letter-spacing: 5%;
 }
 
+h4 {
+    font-weight: 500;
+}
+
+h5 {
+    font-style: italic;
+    margin-bottom: 0.2em;
+}
+
 section {
-    margin-top: 3em;
+    margin-top: 2em;
+}
+
+footer {
+    min-height:100px;
+    margin-left: 0%;
+    background-color: var(--secondary-bg-color);
+    
+}
+
+.line {
+    width: 100%;
+    border-top: 1px solid var(--secondary-bg-color);
+    line-height: 80%;
+    margin-bottom: 0.4em;
+}
+
+.socials-icon {
+    fill: var(--secondary-bg-color);
+    transform: scale(1);
+    transition-duration: 0.1s;
+}
+
+.socials-icon:hover {
+    transform: scale(1.06);
+    transition-duration: 0.1s;
+}
+
+#socials-container {
+    margin-top: 1em;
+    gap: 0.4vw;
+    display: flex;
+    align-items: center;
+}
+
+.card-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.nested-date h5 {
+    margin-bottom: 0;
+}
+
+.info-card ul {
+    width: 80%;
 }
 
 #navbar {
@@ -71,16 +160,16 @@ section {
     padding-top: 10px;
     padding-bottom: 10px;
 
-    background-color:rgb(49, 58, 22);
-    box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.4);
+    background-color: var(--secondary-bg-color);
+    box-shadow: var(--box-shadow);
 }
 
 #navbar a {
-    color: white;
+    color: var(--tertiary-txt-color);
     text-decoration: none;
 
     font-family: "Poppins", sans-serif;
-    font-weight: 400;
+    font-weight: 200;
     font-style: normal;
 }
 
@@ -93,42 +182,45 @@ section {
 
 #navbar-link-container a {
     transform: scale(1);
-    transition-duration: 0.2s;
+    transition-duration: 0.1s;
 }
 
 #navbar-link-container a:hover {
     transform: scale(1.05);
-    transition-duration: 0.2s;
+    transition-duration: 0.1s; 
 }
 
 #logo {
-    font-size:1.5vw;
+    font-size: calc(12px + 0.9vw);
 }
 
 #intro {
     display: flex;
     flex-direction: column;
-    max-width: 60%;
+    max-width: 55%;
 }
 
 #hero {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 10%;
     margin-top: 10em;
+    margin-bottom: 9%;
+    padding-left: 5%;
+    padding-right: 5%;
 }
 
 #me-image {
-    float: left;
     margin-right: 1em;
-    width: 80%;
+    width: 25%;
     border-radius: 100%;
-    box-shadow: 8px 8px 15px rgba(0, 0, 0, 0.4);
+    box-shadow: var(--box-shadow);
 }
 
-#about {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+#resume {
+    background-color: var(--tertiary-bg-color);
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 1%;
+    padding-bottom: 1%;
 }
