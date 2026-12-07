@@ -9,13 +9,23 @@
     --secondary-txt-color: var(--secondary-bg-color);
     --tertiary-txt-color: var(--primary-bg-color);
 
+    --button-bg-color: var(--secondary-bg-color);
+    --button-bg-color-hover: rgb(50, 32, 21);
+
     --box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4);
+
+    scrollbar-color: var(--secondary-bg-color) var(--primary-bg-color);
+    scrollbar-width: thin;
 }
 
 *, *::before, *::after {
     margin: 0;
     padding: 0;
     box-sizing: inherit;
+}
+
+a {
+    color: var(--tertiary-txt-color);
 }
 
 html {
@@ -100,6 +110,11 @@ section {
 }
 
 footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--tertiary-txt-color);
+    gap: 1vw;
     height: 8vh;
     margin-left: 0%;
     background-color: var(--secondary-bg-color);
@@ -122,6 +137,17 @@ footer {
 .socials-icon:hover {
     transform: scale(1.06);
     transition-duration: 0.1s;
+}
+
+.footer-icon {
+    fill: var(--primary-bg-color);
+}
+
+.footer-element-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5vw;
 }
 
 #socials-container {
@@ -255,4 +281,111 @@ footer {
     padding-right: 5%;
     padding-top: 1%;
     padding-bottom: 1%;
+}
+
+#projects-container {
+    --item-height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+
+    height: 50vh;
+    padding-block: calc(40vh - var(--item-height) / 2.5);
+    padding-inline: 2%;
+    margin-top: 3%;
+    margin-left: 10%;
+    margin-right: 10%;
+
+    scrollbar-width: none;
+}
+
+#projects-container > * {
+    flex: 0 0 var(--item-height);
+    scroll-snap-align: start;
+}
+
+/*
+* Terminal Styling Credits: https://uiverse.io/Manish-Tamang/
+*/
+
+.terminal {
+    width: 100%;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    background-color: var(--tertiary-bg-color);
+    color: var(--primary-txt-color);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+    border-width: 0.1em;
+    border-color: var(--secondary-bg-color);
+    border-style: solid;
+}
+
+.terminal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.terminal-dots {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.dot {
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 50%;
+}
+
+.dot-red    { background-color: #ef4444; }
+.dot-yellow { background-color: #eab308; }
+.dot-green  { background-color: #22c55e; }
+
+.terminal-title {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+.terminal-body {
+    display: flex;
+    flex-direction: column;
+    margin-top: 1rem;
+    gap: 1.5vh;
+    
+}
+
+.terminal-body p {
+    margin: 0;
+}
+
+.terminal-prompt {
+    color: #1da44e;
+    text-decoration: none;
+}
+
+.project-link {
+    transform: scale(1.00);
+    transition-duration: 0.1s;
+}
+.project-link:hover {
+    transform: scale(1.02);
+    transition-duration: 0.1s;
+}
+
+.typing-text::after {
+  content: "_";
+  margin-left: 2px;
+  animation: blink 1s steps(1, end) infinite;
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
 }
