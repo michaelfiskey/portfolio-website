@@ -1,0 +1,45 @@
+#local-lift-intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10em;
+    margin-left: 6%;
+    margin-right: 6%;
+}
+
+section {
+    margin-top: 4em;
+    display:flex;
+    flex-direction: column;
+    gap: 1vh;
+}
+
+.horizontal-container {
+    display: flex;
+    align-items:start;
+    gap: 3vw;
+}
+
+.vertical-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3vh;
+}
+
+.single-image-container {
+    display:flex;
+    justify-content: center;
+    align-items:center;
+}
+
+#intro-image {
+    margin-right: 1em;
+    width: 20%;
+    border-radius: 100%;
+    box-shadow: var(--box-shadow);
+}
+
+.a {
+    color: rgb(169, 115, 83);
+}

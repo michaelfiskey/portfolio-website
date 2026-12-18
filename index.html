@@ -5,11 +5,12 @@
         <meta name="description" content="My portfolio that showcases the technical skills I gained over the years.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta charset="UTF-8">
-        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="styles/styles.css">
+        <link rel="icon" type="image/x-icon" href="favicon.ico">
         <script>
             window.sessionStorage.setItem('projectElement', 0); 
             
-            const projectArray = ['local-lift', 'cnn-digit-classifier', 'yurascanner'];
+            const projectArray = ['local-lift', 'yurascanner'];
 
             function scrollUp() { 
                 let currElement = Number(window.sessionStorage.getItem('projectElement'));
@@ -70,13 +71,13 @@
                             </svg>
                         </a>
                         <a href="mailto:fiskey.michael@gmail.com">
-                            <svg class="socials-icon width="calc(1.8em + 0.5vw)" height="calc(1.8em + 0.5vw)" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <svg class="socials-icon" width="calc(1.8em + 0.5vw)" height="calc(1.8em + 0.5vw)" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                 <path fill-rule="evenodd" clip-rule="evenodd" d="M3.75 5.25L3 6V18L3.75 18.75H20.25L21 18V6L20.25 5.25H3.75ZM4.5 7.6955V17.25H19.5V7.69525L11.9999 14.5136L4.5 7.6955ZM18.3099 6.75H5.68986L11.9999 12.4864L18.3099 6.75Z"/>
                             </svg>
                         </a>
                     </div>
                 </div>
-                <img id="me-image" src="me.jpg" alt="photo of me"">
+                <img id="me-image" src="me.jpg" alt="photo of me">
             </section>
         </header>
         <main>
@@ -198,7 +199,6 @@
                 <h2>Projects</h2>
                 <div class="line"></div>
                 <div id="projects-container">
-                    <!-- TO ADD ONCE PROJECTS ARE COMPLETE:
                     <div id="local-lift" class="terminal">
                         <div class="terminal-header">
                             <div class="terminal-dots">
@@ -216,10 +216,10 @@
                                 integrating Google Maps, U.S. Census, and Placer.ai data to automate 
                                 local market research for Culver's franchisees.
                             </p>
-                            <a href="***INCLUDE LINK HERE***" target="_blank" rel="noopener noreferrer" class="terminal-prompt typing-text project-link">$ Click Here To Go To Project</a>
+                            <a href="local-lift.html" rel="noopener noreferrer" class="terminal-prompt typing-text project-link">$ Click Here To Go To Project</a>
                         </div>
                     </div>
-
+                    <!-- TO ADD ONCE PROJECTS ARE COMPLETE:
                     <div id="cnn-digit-classifier" class="terminal">
                         <div class="terminal-header">
                             <div class="terminal-dots">
@@ -282,7 +282,7 @@
                 <a href="https://github.com/michaelfiskey" rel="noopener noreferrer" target="_blank">https://github.com/michaelfiskey</a>
             </div>
             <div class="footer-element-container">
-                <svg class="footer-icon width="calc(1.2em + 0.5vw)" height="calc(1.2em + 0.5vw)" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <svg class="footer-icon" width="calc(1.2em + 0.5vw)" height="calc(1.2em + 0.5vw)" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path fill-rule="evenodd" clip-rule="evenodd" d="M3.75 5.25L3 6V18L3.75 18.75H20.25L21 18V6L20.25 5.25H3.75ZM4.5 7.6955V17.25H19.5V7.69525L11.9999 14.5136L4.5 7.6955ZM18.3099 6.75H5.68986L11.9999 12.4864L18.3099 6.75Z"/>
                 </svg>
                 <a href="mailto:fiskey.michael@gmail.com">fiskey.michael@gmail.com</a>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Local Lift</title>
+        <meta name="description" content="A full-stack marketing intelligence platform that integrates Google Maps, U.S. Census, and Placer.ai data to automate local market research for Culver's franchisees.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="styles/styles.css">
+        <link rel="stylesheet" href="styles/local-lift-styles.css">
+        <link rel="icon" type="image/x-icon" href="favicon.ico">
+        <script>
+            function scrollUp() { window.scrollBy(0, window.innerHeight * -0.70); }
+            function scrollDown() { window.scrollBy(0, window.innerHeight * 0.70); }
+        </script>
+    </head>
+    <body>
+        <header>
+            <nav id="navbar">
+                <a href="index.html#" id="logo">MF</a> 
+                <div id="navbar-link-container">
+                    <a href="index.html#resume">Resume</a>
+                    <a href="index.html#projects">Projects</a>
+                </div>
+            </nav>
+        
+            <section id="local-lift-intro">
+                <h1>Local Lift</h1>
+                <h3 style="margin-bottom: 0.7em">An Application for Culver's Owners and Marketing Teams.</h2>
+                <img id="intro-image" src="images/local-lift/intro-image.png" alt="photo of me">
+            </section>
+        </header>
+        <main>
+            <article>
+                <section id="motivation">
+                    <h2>Motivation</h2>
+                    <p>
+                        I had the idea of starting this project during my time at S&L Companies. 
+                        S&L Companies is a Culver's franchise group that owns 120+ Culver's restaurant locations across 5 states. 
+                        I collected, analyzed, and presented local marketing data for restaurant owners and internal marketing and operations teams as part of my role 
+                        as an analytics engineer. The resources I collected data from offered API support and CSV file download options, 
+                        so I decided to automate the entire data process so it was directly accessible to all stakeholders. 
+                        After I finished the project, I presented it as part of a larger presentation in front of 100+ restaurant owners 
+                        at the franchise wide S&L Companies Leadership Summit that took place in Kohler, Wisconsin. 
+                        Another Culver's franchise also gained interest in Local Lift and purchased access for use.
+                </p>
+                </section>
+                <section id="structure">
+                    <h2>Structure</h2>
+                    <p>
+                        Local Lift is built on a per-tenant isolated architecture, where each tenant acts as a company or franchise consisting of multiple restaurant locations. 
+                        The backend is an API powered by Express.js, with JWT based authentication, rate limiting, and endpoint protection. 
+                        Data is persisted in a PostgreSQL database, and the frontend is built in React.
+                    </p>
+                </section>
+                <section id="features">
+                    <h2>Features</h2>
+                    <p>
+                        Local Lift is composed of three modules. 
+                        The Geofinder module identifies and categorizes nearby locations, 
+                        such as potential collaboration partners or guerrilla marketing targets, 
+                        within a configurable radius of a selected Culver's restaurant. 
+                        It automatically filters out locations that fall closer to a competing Culver's, 
+                        ensuring the analysis reflects only the selected location's true trade area. 
+                        The Census Analysis module ingests U.S. Census Bureau data to produce demographic breakdowns by zip code, 
+                        covering population characteristics, age distributions, income levels, and housing statistics. 
+                        The Experian module extends Placer.ai's demographics report by parsing Experian Mosaic data and the handbook, 
+                        enabling targeted audience segmentation.
+                    </p>
+                    <div class="single-image-container">
+                        <img style="width: 60%" src="images/local-lift/features.png" alt="Local lift features.">
+                    </div>
+                </section>
+                <section id="geofinder">
+                    <h2>Geofinder</h2>
+                    <div class="vertical-container">
+                        <p>
+                            The store select module allows users to choose which restaurant location they would like to analyze within a specified radius. 
+                            In this drop down, along with the census store select module, users can scroll through or search for restaurants within the tenant's database. 
+                            Admins have the additional ability to add and remove locations within this module.
+                        </p>
+                        <div class="horizontal-container">
+                            <img style="width: 50%; height: auto" src="images/local-lift/geofinder-store-select.png" alt="Geofinder map view.">
+                            <img style="width: 50%; height: auto" src="images/local-lift/geofinder-store-select-2.png" alt="Geofinder list view.">
+                        </div>
+                        <p>
+                            Clicking 'Find Locations' generates a map of sites filtered to avoid proximity to other nearby Culver's locations 
+                            and are categorized based on the tenant's needs. 
+                            Culver's does a lot of local restaurant marketing where they might do a collaboration with a nearby school 
+                            or do a custard run for nurses at nearby healthcare centers. 
+                            Filtering to avoid proximity to other Culver's locations ensures the locations included on the map will directly drive traffic 
+                            to their restaurant instead of other nearby Culver's. 
+                            Clicking on a dot on the map will reveal location information like name, address, category, and a link to open the site in Google Maps.
+                            The list view is similar to the map view but instead displays all the locations in a list.
+                        </p>
+                        <div class="horizontal-container">
+                            <img style="width: 50%" src="images/local-lift/geofinder-map-view.png" alt="Geofinder store select.">
+                            <img style="width: 50%" src="images/local-lift/geofinder-list-view.png" alt="Geofinder store select.">
+                        </div>
+                    </div>
+                </section>
+                <section id="census">
+                    <h2>Census</h2>
+                    <p>
+                        The census store select module works just like the geofinder store select. 
+                        Just choose a store from the dropdown and click "Analyze Demographics" to learn more about 
+                        the store's zip code demographics (store add and remove controls also work the same).
+                    </p>
+                    <div class="single-image-container">
+                        <img style="width: 60%" src="images/local-lift/census-store-select.png" alt="Local lift census store select.">
+                    </div>
+                    <p>
+                        The census module pulls from the latest Census datasets through their public API. 
+                        The information included in this report like population count, household count, median age, median household income, 
+                        etc are handpicked metrics that are valuable to the tenant.
+                    </p>
+                    <div class="single-image-container">
+                        <img style="width: 60%" src="images/local-lift/census.png" alt="Local Lift census page.">
+                    </div>
+                </section>
+                <section id="experian">
+                    <h2>Experian</h2>
+                    <p>
+                        S&L and other Culver's franchise groups use Placer.ai, 
+                        which is an advanced location intelligence platform that tracks and analyzes foot traffic, visitor demographics, 
+                        and consumer behavior to help their marketing teams make data informed marketing decisions. 
+                        One feature Placer.ai offers is a demographics report that uses the Experian Mosaic dataset, 
+                        which is a comprehensive consumer segmentation and lifestyle database that classifies households into 
+                        distinct clusters based on their demographics, behaviors, and socioeconomic characteristics. 
+                        The demographics report breaks down a restaurant's visitors by category, showing the population count 
+                        and percentage that falls into each.
+                    </p>
+                    <div class="single-image-container">
+                        <img style="width: 60%" src="images/local-lift/placer-demographics.png" alt="Placer demographics.">
+                    </div>
+                    <div>
+                        <p>This report is missing a few crucial features S&L needed in order to efficiently analyze a local area:</p>
+                        <ul>
+                            <li>It only includes a table view of the data, which makes it hard to visualize (see table above).</li>
+                            <li>
+                                <a class="a" href="https://assets.cengage.com/gale/help/dnow/DataMethodology/MosaicUSA_Handbook.pdf" rel="noopener noreferrer" target="_blank">
+                                    The Experian Mosaic Handbook
+                                </a> 
+                                which includes all of the necessary demographic information is over 300 pages long and difficult to parse.
+                            </li>
+                            <li>It does not include a total average measure of marketing channel responsiveness which helps marketing teams determine which marketing mediums would be most effective to campaign through in the local area.</li>
+                            
+                        </ul>
+                        <p>The Local Lift Experian module was built to solve these issues (admin permission is needed to access this module).</p>
+                    </div>
+                    <div class="horizontal-container">
+                        <img style="width: 50%" src="images/local-lift/experian-full-handbook.png" alt="Experian full handbook.">
+                        <img style="width: 50%" src="images/local-lift/channel-responsiveness.png" alt="Experian channel responsiveness.">
+                    </div>
+                    <p>Placer.ai offers a CSV download option for the data report. A user can download the desired file and easily upload it to Local Lift. Uploading the CSV file triggers the analysis.</p>
+                    <div class="single-image-container">
+                        <img style="width: 60%" src="images/local-lift/experian-file-select.png" alt="Experian file select.">
+                    </div>
+                    <p>
+                        The first module that appears contains two pie charts labeled "Categories" and "Segments". 
+                        The Experian Mosaic dataset includes broad categories of consumer segments labeled A through S (19 categories). 
+                        They break this down further with specific segments labeled A1 through S71 (71 segments). 
+                        These pie charts sort the categories and segments by population size, 
+                        which helps marketing teams understand what categories and segments make up most of a restaurant's foot traffic. 
+                        Each pie chart piece can be clicked, which opens a condensed 5-6 page PDF which only includes information about the specific category/segment. 
+                        The full Experian Mosaic Handbook is long and not fully organized by category or segment, 
+                        meaning users have to jump around the large PDF to gather the information they need. 
+                        This module design solves the issue by only including the necessary information in a concise PDF. 
+                        A user can also click the "Download PDFs" button to download the top 5 categories/segments with the highest population.
+                    </p>
+                    <div class="single-image-container">
+                        <img style="width: 60%" src="images/local-lift/experian-pie-charts.png" alt="Experian pie charts.">
+                    </div>
+                    <p>
+                        Local Lift averages all the marketing responsiveness channels into one graph to help marketing teams understand 
+                        how a restaurant's visitors responds to different marketing channels as a whole. 
+                        This helps teams decide which marketing mediums to run campaigns through.
+                    </p>
+                    <div class="single-image-container">
+                        <img style="width: 60%" src="images/local-lift/experian-totals.png" alt="Experian totals.">
+                    </div>
+                </section>
+                <section id="extra">
+                    <h2>Extra Features</h2>
+                    <p>
+                        A user list is also available to admins which lists all accounts in the tenant's database. 
+                        An admin can remove admin permissions from a user or give a user admin permissions from this dashboard.
+                    </p>
+                    <div class="single-image-container">
+                        <img style="width: 60%" src="images/local-lift/admin.png" alt="Local lift admin page.">
+                    </div>
+                </section>
+                <section style="margin-bottom: 5em"  id="ai-disclosure">
+                    <p><b>NOTE: Though not entirely made by AI, AI was used to assist with the creation of this project.</b></p>
+                </section>
+            </article>
+        </main>
+    </body>
+    <footer>
+    <div class="footer-element-container">
+        <svg class="footer-icon" xmlns="http://www.w3.org/2000/svg" class="icon" style="width: calc(1.1em + 0.5vw);height: (1.1em + 0.5vw);overflow: hidden;" version="1.1" viewBox="0 0 1024 1024">
+            <path 
+                d="M511.6 76.3C264.3 76.2 64 276.4 64 523.5 64 718.9 189.3 885 363.8 946c23.5 5.9 19.9-10.8 19.9-22.2v-77.5c-135.7 15.9-141.2-73.9-150.3-88.9C215 726 171.5 718 184.5 
+                703c30.9-15.9 62.4 4 98.9 57.9 26.4 39.1 77.9 32.5 104 26 5.7-23.5 17.9-44.5 34.7-60.8-140.6-25.2-199.2-111-199.2-213 0-49.5 16.3-95 48.3-131.7-20.4-60.5 1.9-112.3 
+                4.9-120 58.1-5.2 118.5 41.6 123.2 45.3 33-8.9 70.7-13.6 112.9-13.6 42.4 0 80.2 4.9 113.5 13.9 11.3-8.6 67.3-48.8 121.3-43.9 2.9 7.7 24.7 58.3 5.5 118 32.4 36.8 48.9 82.7 
+                48.9 132.3 0 102.2-59 188.1-200 212.9a127.5 127.5 0 0 1 38.1 91v112.5c0.8 9 0 17.9 15 17.9 177.1-59.7 304.6-227 304.6-424.1 0-247.2-200.4-447.3-447.5-447.3z"
+            />
+        </svg>
+        <a href="https://github.com/michaelfiskey" rel="noopener noreferrer" target="_blank">https://github.com/michaelfiskey</a>
+    </div>
+    <div class="footer-element-container">
+        <svg class="footer-icon" width="calc(1.2em + 0.5vw)" height="calc(1.2em + 0.5vw)" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M3.75 5.25L3 6V18L3.75 18.75H20.25L21 18V6L20.25 5.25H3.75ZM4.5 7.6955V17.25H19.5V7.69525L11.9999 14.5136L4.5 7.6955ZM18.3099 6.75H5.68986L11.9999 12.4864L18.3099 6.75Z"/>
+        </svg>
+        <a href="mailto:fiskey.michael@gmail.com">fiskey.michael@gmail.com</a>
+    </div>
+</footer>
+</html>
