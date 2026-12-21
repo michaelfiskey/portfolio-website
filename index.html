@@ -10,7 +10,7 @@
         <script>
             window.sessionStorage.setItem('projectElement', 0); 
             
-            const projectArray = ['local-lift', 'yurascanner'];
+            const projectArray = ['local-lift', 'nn-digit-classifier', 'yurascanner'];
 
             function scrollUp() { 
                 let currElement = Number(window.sessionStorage.getItem('projectElement'));
@@ -219,8 +219,7 @@
                             <a href="local-lift.html" rel="noopener noreferrer" class="terminal-prompt typing-text project-link">$ Click Here To Go To Project</a>
                         </div>
                     </div>
-                    <!-- TO ADD ONCE PROJECTS ARE COMPLETE:
-                    <div id="cnn-digit-classifier" class="terminal">
+                    <div id="nn-digit-classifier" class="terminal">
                         <div class="terminal-header">
                             <div class="terminal-dots">
                                 <span class="dot dot-red"></span>
@@ -230,16 +229,15 @@
                             <p class="terminal-title">project #2</p>
                         </div>
                         <div class="terminal-body">
-                            <p class="terminal-prompt">$ cnn digit classifier</p>
+                            <p class="terminal-prompt">$ nn digit classifier</p>
                             <p>+ python, numpy</p>
                             <p> 
                                 achieved 95% accuracy on the MNIST dataset by constructing a deep neural network from scratch (No ML Libraries),
                                 including manual backpropagation, leaky ReLU, softmax, and cross-entropy loss functions. 
                             </p>
-                            <a href="***INCLUDE LINK HERE***" target="_blank" rel="noopener noreferrer" class="terminal-prompt typing-text project-link">$ Click Here To Go To Project</a>
+                            <a href="https://github.com/michaelfiskey/nn-mnist/" target="_blank" rel="noopener noreferrer" class="terminal-prompt typing-text project-link">$ Click Here To Go To Project</a>
                         </div>
                     </div>
-                    -->
                     <div id="yurascanner" class="terminal">
                         <div class="terminal-header">
                             <div class="terminal-dots">
