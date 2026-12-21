@@ -43,3 +43,33 @@ section {
 .a {
     color: rgb(169, 115, 83);
 }
+
+@media (max-width: 768px) {
+    #local-lift-intro {
+        margin-top: 6em;
+        text-align: center;
+    }
+
+    #intro-image {
+        width: 50%;
+        max-width: 220px;
+        margin-right: 0;
+    }
+
+    section {
+        margin-top: 2.5em;
+        gap: 0.8em;
+    }
+
+    .horizontal-container {
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    /* Images have inline widths, so these overrides need !important. */
+    .horizontal-container img,
+    .single-image-container img {
+        width: 100% !important;
+        height: auto;
+    }
+}

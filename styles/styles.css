@@ -389,3 +389,122 @@ footer {
     opacity: 0;
   }
 }
+
+@media (max-width: 768px) {
+    html {
+        scroll-padding-top: 70px;
+    }
+
+    main {
+        margin-left: 4%;
+        margin-right: 4%;
+    }
+
+    ul, ol {
+        margin-left: 1.2em;
+        line-height: 1.4em;
+    }
+
+    h1 {
+        font-size: clamp(2.5rem, 11vw, 3.5rem);
+    }
+
+    h3 {
+        font-size: clamp(1rem, 4.5vw, 1.5rem);
+    }
+
+    #navbar {
+        padding-top: 14px;
+        padding-bottom: 14px;
+    }
+
+    #navbar-link-container {
+        gap: 1.5em;
+        padding-right: 0;
+    }
+
+    #hero {
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+        gap: 2em;
+        margin-top: 6em;
+        margin-bottom: 3em;
+    }
+
+    #intro {
+        max-width: 100%;
+        align-items: center;
+    }
+
+    #socials-container {
+        gap: 0.8em;
+        justify-content: center;
+    }
+
+    #me-image {
+        width: 55%;
+        max-width: 240px;
+        margin-right: 0;
+    }
+
+    #resume {
+        padding: 1em 5%;
+    }
+
+    .card-title {
+        flex-direction: column;
+        gap: 0.3em;
+        margin-bottom: 0.6em;
+    }
+
+    .card-title h4,
+    .card-title h5 {
+        line-height: 1.3em;
+    }
+
+    .card-title > h4:last-child {
+        font-weight: 300;
+        font-size: 0.9em;
+    }
+
+    .info-card ul {
+        width: 100%;
+    }
+
+    #projects-container {
+        height: auto;
+        overflow-y: visible;
+        scroll-snap-type: none;
+        padding: 0;
+        margin: 1.5em 0 3em 0;
+    }
+
+    #projects-container > * {
+        flex: auto;
+    }
+
+    .terminal {
+        padding: 1rem;
+        font-size: 0.9rem;
+    }
+
+    .terminal-body {
+        gap: 0.8em;
+    }
+
+    #nav-button-container {
+        display: none;
+    }
+
+    footer {
+        flex-direction: column;
+        height: auto;
+        gap: 0.6em;
+        padding: 1.2em 0;
+    }
+
+    .footer-element-container {
+        gap: 0.5em;
+    }
+}
